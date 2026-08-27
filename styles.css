@@ -325,6 +325,10 @@ body.aftermath .deadline {
   border-top: 1px solid #32191a;
 }
 
+.deadline:empty {
+  display: none;
+}
+
 .deadline.reached {
   color: var(--signal);
 }
