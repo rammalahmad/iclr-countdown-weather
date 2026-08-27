@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Countdown to the ICLR 2027 paper deadline." />
+    <title>ICLR 2027 Deadline</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="sun-haze" id="sun-haze" aria-hidden="true"></div>
+    <div class="storm-haze" id="storm-haze" aria-hidden="true"></div>
+    <div class="fog" id="fog" aria-hidden="true"></div>
+    <div class="aftermath-dawn" id="aftermath-dawn" aria-hidden="true">
+      <span class="aftermath-sun" id="aftermath-sun"></span>
+    </div>
+    <div class="lightning-flash" id="lightning-flash" aria-hidden="true"></div>
+    <canvas class="blood-rain" id="blood-rain" aria-hidden="true"></canvas>
+    <canvas class="window-condensation" id="window-condensation" aria-hidden="true"></canvas>
+    <main>
+      <p class="heading">ICLR 2027 / Final paper deadline</p>
+
+      <div class="countdown" aria-label="Time remaining" aria-live="polite">
+        <div>
+          <span class="value" id="days">--</span>
+          <span class="label">Days</span>
+        </div>
+        <i>:</i>
+        <div>
+          <span class="value" id="hours">--</span>
+          <span class="label">Hours</span>
+        </div>
+        <i>:</i>
+        <div>
+          <span class="value" id="minutes">--</span>
+          <span class="label">Minutes</span>
+        </div>
+        <i>:</i>
+        <div>
+          <span class="value" id="seconds">--</span>
+          <span class="label">Seconds</span>
+        </div>
+      </div>
+
+      <p class="deadline" id="deadline-status">
+        26 September 2026 — 14:00 Paris time
+      </p>
+    </main>
+  </body>
+</html>
